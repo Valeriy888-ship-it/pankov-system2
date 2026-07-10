@@ -1,0 +1,2022 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Система роста для косметологов | Валерий Панков | Доход 150 000+ рублей</title>
+    <meta name="description" content="Выведу ваш кабинет из хаоса в системный бизнес с доходом 150 000+ рублей за 2 месяца. Инженерный подход к бьюти-бизнесу.">
+    <script src="https://mc.yandex.ru/metrika/tag.js" async></script>
+    <script type="text/javascript">
+        (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+        (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+        ym(106064210, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true });
+    </script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fontsource-inter@5.0.0/index.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary: #E8772E;
+            --primary-dark: #C96320;
+            --primary-light: #F4A261;
+            --dark: #1A1A1A;
+            --gray-900: #2D2D2D;
+            --gray-700: #4A4A4A;
+            --gray-500: #7A7A7A;
+            --gray-300: #C4C4C4;
+            --gray-100: #F5F5F5;
+            --white: #FFFFFF;
+            --success: #2ECC71;
+            --shadow-sm: 0 2px 8px rgba(0,0,0,0.08);
+            --shadow-md: 0 4px 20px rgba(0,0,0,0.12);
+            --shadow-lg: 0 8px 40px rgba(0,0,0,0.16);
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--gray-900);
+            line-height: 1.6;
+            background: var(--white);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        
+        /* Header */
+        header {
+            background: var(--white);
+            border-bottom: 1px solid var(--gray-100);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .header-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 0;
+        }
+        
+        .logo {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--dark);
+            text-decoration: none;
+            letter-spacing: -0.5px;
+        }
+        
+        .logo span {
+            color: var(--primary);
+        }
+        
+        nav {
+            display: flex;
+            gap: 32px;
+            align-items: center;
+        }
+        
+        nav a {
+            color: var(--gray-700);
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+        
+        nav a:hover {
+            color: var(--primary);
+        }
+        
+        .header-phone {
+            color: var(--dark);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 14px 28px;
+            background: var(--primary);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 15px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.2s;
+            text-align: center;
+        }
+        
+        .btn:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+        
+        .btn-outline:hover {
+            background: var(--primary);
+            color: var(--white);
+        }
+        
+        .btn-large {
+            padding: 18px 36px;
+            font-size: 16px;
+        }
+        
+        /* Hero */
+        .hero {
+            padding: 80px 0 100px;
+            background: linear-gradient(135deg, #FFF8F0 0%, #FFFFFF 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(232,119,46,0.08) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-badge {
+            display: inline-block;
+            padding: 6px 16px;
+            background: rgba(232,119,46,0.1);
+            color: var(--primary);
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 24px;
+        }
+        
+        .hero h1 {
+            font-size: 48px;
+            line-height: 1.15;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 24px;
+            letter-spacing: -1px;
+        }
+        
+        .hero h1 span {
+            color: var(--primary);
+        }
+        
+        .hero-subtitle {
+            font-size: 18px;
+            color: var(--gray-700);
+            margin-bottom: 32px;
+            line-height: 1.7;
+        }
+        
+        .hero-stats {
+            display: flex;
+            gap: 40px;
+            margin-bottom: 40px;
+            padding: 24px;
+            background: var(--white);
+            border-radius: 12px;
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .hero-stat {
+            text-align: left;
+        }
+        
+        .hero-stat-value {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--primary);
+            line-height: 1;
+        }
+        
+        .hero-stat-label {
+            font-size: 13px;
+            color: var(--gray-500);
+            margin-top: 4px;
+        }
+        
+        .hero-cta {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        
+        .hero-note {
+            font-size: 13px;
+            color: var(--gray-500);
+            margin-top: 16px;
+        }
+        
+        .hero-image {
+            position: relative;
+        }
+        
+        .hero-image img {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .hero-image-badge {
+            position: absolute;
+            bottom: 30px;
+            left: -20px;
+            background: var(--white);
+            padding: 16px 20px;
+            border-radius: 12px;
+            box-shadow: var(--shadow-md);
+            font-size: 14px;
+            font-weight: 600;
+        }
+        
+        .hero-image-badge span {
+            color: var(--primary);
+        }
+        
+        /* Section styles */
+        section {
+            padding: 100px 0;
+        }
+        
+        .section-label {
+            display: inline-block;
+            padding: 6px 16px;
+            background: rgba(232,119,46,0.1);
+            color: var(--primary);
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .section-title {
+            font-size: 40px;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 20px;
+            letter-spacing: -0.5px;
+            line-height: 1.2;
+        }
+        
+        .section-subtitle {
+            font-size: 18px;
+            color: var(--gray-700);
+            max-width: 700px;
+            margin-bottom: 60px;
+        }
+        
+        /* Segments */
+        .segments {
+            background: var(--gray-100);
+        }
+        
+        .segments-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+        
+        .segment-card {
+            background: var(--white);
+            padding: 28px;
+            border-radius: 16px;
+            border-left: 4px solid var(--primary);
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+        
+        .segment-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .segment-card h3 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--dark);
+        }
+        
+        .segment-card p {
+            font-size: 15px;
+            color: var(--gray-700);
+            line-height: 1.6;
+        }
+        
+        .segment-card .segment-pain {
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 1px solid var(--gray-100);
+            font-size: 14px;
+            color: var(--gray-500);
+            font-style: italic;
+        }
+        
+        /* About */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 80px;
+            align-items: center;
+        }
+        
+        .about-image {
+            position: relative;
+        }
+        
+        .about-image img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .about-image::after {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            right: -20px;
+            width: 100%;
+            height: 100%;
+            border: 3px solid var(--primary);
+            border-radius: 20px;
+            z-index: -1;
+        }
+        
+        .about-content h2 {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 24px;
+            line-height: 1.2;
+        }
+        
+        .about-content p {
+            font-size: 16px;
+            color: var(--gray-700);
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+        
+        .about-facts {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-top: 32px;
+        }
+        
+        .about-fact {
+            padding: 20px;
+            background: var(--gray-100);
+            border-radius: 12px;
+        }
+        
+        .about-fact-value {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 4px;
+        }
+        
+        .about-fact-label {
+            font-size: 13px;
+            color: var(--gray-500);
+        }
+        
+        /* Method */
+        .method {
+            background: var(--dark);
+            color: var(--white);
+        }
+        
+        .method .section-label {
+            background: rgba(232,119,46,0.2);
+        }
+        
+        .method .section-title {
+            color: var(--white);
+        }
+        
+        .method .section-subtitle {
+            color: var(--gray-300);
+        }
+        
+        .method-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        
+        .method-card {
+            background: var(--gray-900);
+            padding: 36px;
+            border-radius: 16px;
+            border: 1px solid rgba(255,255,255,0.08);
+            transition: all 0.3s;
+            position: relative;
+        }
+        
+        .method-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-4px);
+        }
+        
+        .method-number {
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--primary);
+            opacity: 0.3;
+            line-height: 1;
+            margin-bottom: 16px;
+        }
+        
+        .method-card h3 {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        
+        .method-card p {
+            font-size: 15px;
+            color: var(--gray-300);
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        
+        .method-result {
+            padding: 12px 16px;
+            background: rgba(232,119,46,0.15);
+            border-radius: 8px;
+            font-size: 13px;
+            color: var(--primary-light);
+            font-weight: 600;
+        }
+        
+        /* Mindmap */
+        .mindmap {
+            background: var(--gray-100);
+            text-align: center;
+        }
+        
+        .mindmap-image {
+            max-width: 900px;
+            margin: 0 auto;
+            border-radius: 16px;
+            box-shadow: var(--shadow-md);
+            background: var(--white);
+            padding: 40px;
+        }
+        
+        .mindmap-image img {
+            width: 100%;
+            border-radius: 12px;
+        }
+        
+        /* Steps */
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            margin-top: 60px;
+        }
+        
+        .step-card {
+            text-align: center;
+            padding: 32px 24px;
+            background: var(--white);
+            border-radius: 16px;
+            box-shadow: var(--shadow-sm);
+            position: relative;
+        }
+        
+        .step-card::after {
+            content: '→';
+            position: absolute;
+            right: -20px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 24px;
+            color: var(--primary);
+            font-weight: 700;
+        }
+        
+        .step-card:last-child::after {
+            display: none;
+        }
+        
+        .step-number {
+            width: 48px;
+            height: 48px;
+            background: var(--primary);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 20px;
+            margin: 0 auto 20px;
+        }
+        
+        .step-card h3 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        
+        .step-card p {
+            font-size: 14px;
+            color: var(--gray-700);
+            line-height: 1.6;
+        }
+        
+        /* Results */
+        .results {
+            background: var(--gray-100);
+        }
+        
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            margin-bottom: 80px;
+        }
+        
+        .result-card {
+            background: var(--white);
+            padding: 32px;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .result-value {
+            font-size: 40px;
+            font-weight: 700;
+            color: var(--primary);
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+        
+        .result-label {
+            font-size: 14px;
+            color: var(--gray-700);
+            font-weight: 500;
+        }
+        
+        /* Cases */
+        .cases-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        
+        .case-card {
+            background: var(--white);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s;
+        }
+        
+        .case-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .case-header {
+            background: var(--primary);
+            color: var(--white);
+            padding: 24px;
+        }
+        
+        .case-name {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+        
+        .case-city {
+            font-size: 13px;
+            opacity: 0.9;
+        }
+        
+        .case-body {
+            padding: 24px;
+        }
+        
+        .case-metrics {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--gray-100);
+        }
+        
+        .case-metric {
+            text-align: center;
+        }
+        
+        .case-metric-value {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        
+        .case-metric-label {
+            font-size: 11px;
+            color: var(--gray-500);
+            margin-top: 2px;
+        }
+        
+        .case-text {
+            font-size: 14px;
+            color: var(--gray-700);
+            line-height: 1.6;
+            font-style: italic;
+        }
+        
+        /* Reviews */
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        
+        .review-card {
+            background: var(--white);
+            padding: 32px;
+            border-radius: 16px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--gray-100);
+        }
+        
+        .review-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+        
+        .review-avatar {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-weight: 700;
+            font-size: 20px;
+        }
+        
+        .review-name {
+            font-weight: 700;
+            font-size: 16px;
+            margin-bottom: 2px;
+        }
+        
+        .review-role {
+            font-size: 13px;
+            color: var(--gray-500);
+        }
+        
+        .review-text {
+            font-size: 15px;
+            color: var(--gray-700);
+            line-height: 1.6;
+            margin-bottom: 16px;
+        }
+        
+        .review-result {
+            padding: 12px;
+            background: rgba(46,204,113,0.1);
+            border-radius: 8px;
+            font-size: 13px;
+            color: var(--success);
+            font-weight: 600;
+        }
+        
+        /* Guarantee */
+        .guarantee {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: var(--white);
+            text-align: center;
+        }
+        
+        .guarantee-box {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 48px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .guarantee-icon {
+            font-size: 64px;
+            margin-bottom: 24px;
+        }
+        
+        .guarantee h2 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        
+        .guarantee p {
+            font-size: 17px;
+            line-height: 1.7;
+            opacity: 0.95;
+        }
+        
+        /* Lead Magnet */
+        .lead-magnet {
+            background: var(--gray-100);
+        }
+        
+        .lead-magnet-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        .lead-magnet-visual {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-md);
+            text-align: center;
+        }
+        
+        .lead-magnet-icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+        }
+        
+        .lead-magnet-title {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        
+        .lead-magnet-subtitle {
+            font-size: 14px;
+            color: var(--gray-500);
+            margin-bottom: 24px;
+        }
+        
+        .lead-magnet-list {
+            text-align: left;
+            list-style: none;
+        }
+        
+        .lead-magnet-list li {
+            padding: 12px 0;
+            border-bottom: 1px solid var(--gray-100);
+            font-size: 15px;
+            color: var(--gray-700);
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+        
+        .lead-magnet-list li::before {
+            content: '✓';
+            color: var(--primary);
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        
+        /* CTA */
+        .cta {
+            background: var(--dark);
+            color: var(--white);
+        }
+        
+        .cta-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        .cta-content h2 {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        
+        .cta-content p {
+            font-size: 16px;
+            color: var(--gray-300);
+            margin-bottom: 32px;
+            line-height: 1.7;
+        }
+        
+        .cta-benefits {
+            list-style: none;
+            margin-bottom: 32px;
+        }
+        
+        .cta-benefits li {
+            padding: 12px 0;
+            font-size: 15px;
+            color: var(--gray-300);
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+        
+        .cta-benefits li::before {
+            content: '✓';
+            color: var(--primary);
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        
+        .spots-counter {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 18px;
+            background: rgba(232,119,46,0.2);
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--primary-light);
+            margin-bottom: 24px;
+        }
+        
+        .spots-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--primary);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.4; }
+        }
+        
+        .cta-form {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 20px;
+            color: var(--dark);
+        }
+        
+        .cta-form h3 {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        
+        .cta-form-subtitle {
+            font-size: 14px;
+            color: var(--gray-500);
+            margin-bottom: 24px;
+        }
+        
+        .form-group {
+            margin-bottom: 16px;
+        }
+        
+        .form-group label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: var(--gray-700);
+        }
+        
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 14px 16px;
+            border: 1px solid var(--gray-300);
+            border-radius: 8px;
+            font-size: 15px;
+            font-family: inherit;
+            transition: border-color 0.2s;
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+        
+        .form-submit {
+            width: 100%;
+            margin-top: 8px;
+        }
+        
+        .form-note {
+            font-size: 12px;
+            color: var(--gray-500);
+            text-align: center;
+            margin-top: 16px;
+        }
+        
+        .form-note a {
+            color: var(--primary);
+        }
+        
+        .form-success {
+            display: none;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        
+        .form-success.active {
+            display: block;
+        }
+        
+        .form-success-icon {
+            font-size: 64px;
+            margin-bottom: 16px;
+        }
+        
+        .form-success h4 {
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+        
+        .form-success p {
+            color: var(--gray-700);
+            font-size: 14px;
+        }
+        
+        /* Articles */
+        .articles-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+        }
+        
+        .article-card {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 32px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--gray-100);
+            transition: all 0.3s;
+        }
+        
+        .article-card:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateY(-2px);
+        }
+        
+        .article-tag {
+            display: inline-block;
+            padding: 4px 12px;
+            background: rgba(232,119,46,0.1);
+            color: var(--primary);
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+        
+        .article-card h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            line-height: 1.3;
+        }
+        
+        .article-card p {
+            font-size: 14px;
+            color: var(--gray-700);
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        
+        .article-link {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+        }
+        
+        .article-link:hover {
+            text-decoration: underline;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: var(--gray-300);
+            padding: 60px 0 30px;
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-brand {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 12px;
+        }
+        
+        .footer-brand span {
+            color: var(--primary);
+        }
+        
+        .footer-desc {
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        
+        .footer-title {
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 16px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: var(--gray-300);
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+        
+        .footer-links a:hover {
+            color: var(--primary);
+        }
+        
+        .footer-bottom {
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            font-size: 13px;
+        }
+        
+        .footer-legal {
+            font-size: 12px;
+            color: var(--gray-500);
+            line-height: 1.6;
+        }
+        
+        /* Popup */
+        .popup-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.7);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .popup-overlay.active {
+            display: flex;
+        }
+        
+        .popup {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 500px;
+            width: 100%;
+            position: relative;
+            animation: popupIn 0.3s ease;
+        }
+        
+        @keyframes popupIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .popup-close {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            width: 36px;
+            height: 36px;
+            background: var(--gray-100);
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.2s;
+        }
+        
+        .popup-close:hover {
+            background: var(--gray-300);
+        }
+        
+        .popup-icon {
+            font-size: 56px;
+            text-align: center;
+            margin-bottom: 16px;
+        }
+        
+        .popup h3 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            text-align: center;
+        }
+        
+        .popup p {
+            font-size: 15px;
+            color: var(--gray-700);
+            text-align: center;
+            margin-bottom: 24px;
+            line-height: 1.6;
+        }
+        
+        /* Telegram Bot */
+        .telegram-bot {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 99;
+        }
+        
+        .telegram-btn {
+            width: 60px;
+            height: 60px;
+            background: #2AABEE;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            text-decoration: none;
+            box-shadow: var(--shadow-md);
+            transition: all 0.3s;
+            font-size: 28px;
+        }
+        
+        .telegram-btn:hover {
+            transform: scale(1.1);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .telegram-tooltip {
+            position: absolute;
+            bottom: 70px;
+            right: 0;
+            background: var(--white);
+            padding: 16px 20px;
+            border-radius: 12px;
+            box-shadow: var(--shadow-md);
+            width: 240px;
+            font-size: 14px;
+            color: var(--gray-700);
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s;
+        }
+        
+        .telegram-bot:hover .telegram-tooltip {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        /* Mobile */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+        }
+        
+        @media (max-width: 968px) {
+            .hero-grid,
+            .about-grid,
+            .lead-magnet-grid,
+            .cta-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .hero h1 {
+                font-size: 36px;
+            }
+            
+            .section-title {
+                font-size: 32px;
+            }
+            
+            .method-grid,
+            .results-grid,
+            .steps-grid,
+            .cases-grid,
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .segments-grid,
+            .articles-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            
+            .step-card::after {
+                display: none;
+            }
+            
+            nav {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero-image {
+                order: -1;
+            }
+            
+            .hero-image img {
+                max-width: 300px;
+                margin: 0 auto;
+                display: block;
+            }
+        }
+        
+        @media (max-width: 600px) {
+            .hero {
+                padding: 40px 0 60px;
+            }
+            
+            section {
+                padding: 60px 0;
+            }
+            
+            .hero h1 {
+                font-size: 28px;
+            }
+            
+            .hero-stats {
+                flex-direction: column;
+                gap: 16px;
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .about-facts {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="header-inner">
+            <a href="#" class="logo">ПАНКОВ <span>SYSTEM</span></a>
+            <nav>
+                <a href="#segments">Для кого</a>
+                <a href="#about">Кто я</a>
+                <a href="#method">Метод</a>
+                <a href="#cases">Кейсы</a>
+                <a href="#articles">Материалы</a>
+                <a href="tel:+79174178388" class="header-phone">+7 917 417-83-88</a>
+                <a href="#cta-form" class="btn">Бесплатный аудит</a>
+            </nav>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <div class="hero-badge">Для косметологов-предпринимателей</div>
+                <h1>Выведу ваш кабинет из хаоса в системный бизнес с доходом <span>150 000+ рублей</span> за 2 месяца</h1>
+                <p class="hero-subtitle">
+                    Без найма сотрудников. Без слива бюджета на рекламу. Инженерный подход к вашему бьюти-бизнесу: сначала тушим пожар, потом строим фундамент, потом надстраиваем этажи.
+                </p>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <div class="hero-stat-value">150 000+ ₽</div>
+                        <div class="hero-stat-label">Целевой доход учеников</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-value">2 месяца</div>
+                        <div class="hero-stat-label">До результата</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-value">89%</div>
+                        <div class="hero-stat-label">Возвращаемость клиентов</div>
+                    </div>
+                </div>
+                <div class="hero-cta">
+                    <a href="#cta-form" class="btn btn-large">Получить стратегию роста</a>
+                    <a href="#method" class="btn btn-outline btn-large">Как это работает</a>
+                </div>
+                <p class="hero-note">Бесплатный разбор вашей системы за 20 минут. Осталось 3 места на этой неделе.</p>
+            </div>
+            <div class="hero-image">
+                <img src="https://image.qwenlm.ai/public_source/44ad33fb-e6c6-43e7-ab61-9d27afe679ca/10742f194-3166-4cde-9a90-ef01dd3cf9d8.png" alt="Валерий Панков, бизнес-наставник для косметологов">
+                <div class="hero-image-badge">
+                    <span>5 лет</span> реального опыта в бьюти-бизнесе
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="segments" id="segments">
+    <div class="container">
+        <div class="section-label">Если вы узнали себя</div>
+        <h2 class="section-title">С какими ситуациями я работаю</h2>
+        <p class="section-subtitle">
+            Выберите свой сценарий. Для каждого из них у меня есть проверенный алгоритм решения.
+        </p>
+        <div class="segments-grid">
+            <div class="segment-card">
+                <h3> Мастер-ремесленник в малом городе</h3>
+                <p>Работаете одна, часто на дому или в дешевой аренде. Сарафанное радио молчит неделями, и нечем платить за аренду.</p>
+                <div class="segment-pain">"День сурка, безденежье, страх показаться алчной."</div>
+            </div>
+            <div class="segment-card">
+                <h3>😔 Выгоревший эксперт</h3>
+                <p>7-15 лет опыта, но спина уже отказывает, а доход жестко привязан к количеству процедур руками.</p>
+                <div class="segment-pain">"Денег много, а жизни нет. Хочу зарабатывать умом, а не руками."</div>
+            </div>
+            <div class="segment-card">
+                <h3>🏢 Владелец студии в хаосе</h3>
+                <p>Студия на 2-3 кабинета, есть наемные мастера. Бизнес работает только пока вы лично в нем находитесь.</p>
+                <div class="segment-pain">"Все рухнет без моего контроля. Рекламный бюджет сливается в ноль."</div>
+            </div>
+            <div class="segment-card">
+                <h3>⚕️ Совместитель (найм + косметология)</h3>
+                <p>Медик, подрабатывающий косметологом. Устали разрываться между дежурствами и частной практикой.</p>
+                <div class="segment-pain">"Боюсь остаться без денег, если уйду из найма."</div>
+            </div>
+            <div class="segment-card">
+                <h3>🎓 Новичок после курсов</h3>
+                <p>Диплом есть, клиентской базы почти нет. Боитесь назвать цену и показаться навязчивой.</p>
+                <div class="segment-pain">"Синдром самозванца, страх осуждения близких."</div>
+            </div>
+            <div class="segment-card">
+                <h3>👶 Возвращение из декрета</h3>
+                <p>Были практикующим косметологом, ушли в декрет на 1-3 года. Старая база "остыла", нет энергии на маркетинг.</p>
+                <div class="segment-pain">"Меня забыли клиенты, навыки устарели, чувство вины."</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-image">
+                <img src="https://image.qwenlm.ai/public_source/44ad33fb-e6c6-43e7-ab61-9d27afe679ca/10742f194-3166-4cde-9a90-ef01dd3cf9d8.png" alt="Валерий Панков">
+            </div>
+            <div class="about-content">
+                <div class="section-label">Кто я</div>
+                <h2>Инженер, который научился чинить бизнес так же, как чинил металл</h2>
+                <p>
+                    Я Валерий Панков. 10 лет работал инженером-дефектоскопистом. Моя задача была находить скрытые трещины в металле, которые не видны глазу, но разрушают конструкцию изнутри.
+                </p>
+                <p>
+                    5 лет назад я купил салон красоты. Он был в кризисе: долги, текучка мастеров, пустые окна. Я применил тот же подход: нашел "трещины" в бизнес-процессах, устранил их, выстроил систему.
+                </p>
+                <p>
+                    Через 18 месяцев салон вышел на <strong>1 000 000 рублей чистой прибыли в месяц</strong>. Сейчас я помогаю косметологам делать то же самое в их кабинетах. Не даю мотивационных речей. Даю чертеж, по которому вы строите бизнес как механизм.
+                </p>
+                <div class="about-facts">
+                    <div class="about-fact">
+                        <div class="about-fact-value">10 лет</div>
+                        <div class="about-fact-label">Инженерного опыта</div>
+                    </div>
+                    <div class="about-fact">
+                        <div class="about-fact-value">5 лет</div>
+                        <div class="about-fact-label">Владения салоном</div>
+                    </div>
+                    <div class="about-fact">
+                        <div class="about-fact-value">0 → 1 млн</div>
+                        <div class="about-fact-label">Вывод из кризиса</div>
+                    </div>
+                    <div class="about-fact">
+                        <div class="about-fact-value">50+</div>
+                        <div class="about-fact-label">Учениц с результатом</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="method" id="method">
+    <div class="container">
+        <div class="section-label">Методология</div>
+        <h2 class="section-title">Три этапа: от пожара к системе</h2>
+        <p class="section-subtitle">
+            Сначала тушим пожар и получаем быстрые деньги. Потом строим фундамент. Потом надстраиваем этажи. Никакого хаоса.
+        </p>
+        <div class="method-grid">
+            <div class="method-card">
+                <div class="method-number">01</div>
+                <h3>Быстрые деньги</h3>
+                <p>Реанимация базы клиентов за 2 недели. Скрипты возвращения "спящих" клиентов, которые не требуют вложений в рекламу.</p>
+                <div class="method-result">Результат: +30-50% к доходу за 14 дней</div>
+            </div>
+            <div class="method-card">
+                <div class="method-number">02</div>
+                <h3>Система и конверсия</h3>
+                <p>Внедрение CRM, скриптов консультаций, системы напоминаний и допродаж. Бизнес перестает быть решето.</p>
+                <div class="method-result">Результат: 85% возвращаемость клиентов</div>
+            </div>
+            <div class="method-card">
+                <div class="method-number">03</div>
+                <h3>Трафик и масштаб</h3>
+                <p>Привлечение новых клиентов без слива бюджета. Автоматизация, которая работает без вашего постоянного участия.</p>
+                <div class="method-result">Результат: запись на 3 недели вперед</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="mindmap">
+    <div class="container">
+        <div class="section-label">Наглядная схема</div>
+        <h2 class="section-title">Путь от хаоса к системе</h2>
+        <p class="section-subtitle" style="margin: 0 auto 40px;">
+            Каждый этап опирается на предыдущий. Нельзя строить трафик, пока не закрыты дыры в базе.
+        </p>
+        <div class="mindmap-image">
+            <img src="https://image.qwenlm.ai/public_source/44ad33fb-e6c6-43e7-ab61-9d27afe679ca/111bfd7b5-34c0-403b-a880-beb50ad7fe28.png" alt="Mind-карта трех этапов роста">
+        </div>
+    </div>
+</section>
+
+<section class="steps">
+    <div class="container">
+        <div class="section-label">Как мы работаем</div>
+        <h2 class="section-title">Четыре шага к результату</h2>
+        <p class="section-subtitle">
+            Процесс прозрачный и контролируемый. Вы всегда знаете, на каком этапе находитесь.
+        </p>
+        <div class="steps-grid">
+            <div class="step-card">
+                <div class="step-number">1</div>
+                <h3>Диагностика</h3>
+                <p>20-минутный созвон. Находим 3 точки роста в вашем кабинете. Без обязательств.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">2</div>
+                <h3>План действий</h3>
+                <p>Получаете пошаговый план на 2 месяца с конкретными цифрами и сроками.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">3</div>
+                <h3>Внедрение</h3>
+                <p>Работаем вместе. Я контролирую каждый этап, даю обратную связь, корректирую.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">4</div>
+                <h3>Результат</h3>
+                <p>Выходите на стабильный доход 150 000+ рублей. Бизнес работает по цифрам.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="results" id="results">
+    <div class="container">
+        <div class="section-label">Результаты</div>
+        <h2 class="section-title">Цифры, которые говорят сами за себя</h2>
+        <p class="section-subtitle">
+            Средние показатели учениц после прохождения программы наставничества.
+        </p>
+        <div class="results-grid">
+            <div class="result-card">
+                <div class="result-value">2.5×</div>
+                <div class="result-label">Рост дохода за 2 месяца</div>
+            </div>
+            <div class="result-card">
+                <div class="result-value">89%</div>
+                <div class="result-label">Возвращаемость клиентов</div>
+            </div>
+            <div class="result-card">
+                <div class="result-value">+3 ч</div>
+                <div class="result-label">Свободного времени в день</div>
+            </div>
+            <div class="result-card">
+                <div class="result-value">94%</div>
+                <div class="result-label">Удовлетворенность учениц</div>
+            </div>
+        </div>
+
+        <h3 style="font-size: 28px; font-weight: 700; margin-bottom: 32px; text-align: center;">Реальные кейсы учениц</h3>
+        <div class="cases-grid">
+            <div class="case-card">
+                <div class="case-header">
+                    <div class="case-name">Анна, Москва</div>
+                    <div class="case-city">Косметолог, 8 лет опыта</div>
+                </div>
+                <div class="case-body">
+                    <div class="case-metrics">
+                        <div class="case-metric">
+                            <div class="case-metric-value">70 000 ₽</div>
+                            <div class="case-metric-label">Было</div>
+                        </div>
+                        <div class="case-metric">
+                            <div class="case-metric-value">180 000 ₽</div>
+                            <div class="case-metric-label">Стало</div>
+                        </div>
+                        <div class="case-metric">
+                            <div class="case-metric-value">4 мес</div>
+                            <div class="case-metric-label">Срок</div>
+                        </div>
+                    </div>
+                    <p class="case-text">"После внедрения CRM и скриптов консультаций мой доход вырос с 70 до 180 тысяч за 4 месяца. Теперь у меня есть время на семью."</p>
+                </div>
+            </div>
+            <div class="case-card">
+                <div class="case-header">
+                    <div class="case-name">Екатерина, СПб</div>
+                    <div class="case-city">Косметолог, 5 лет опыта</div>
+                </div>
+                <div class="case-body">
+                    <div class="case-metrics">
+                        <div class="case-metric">
+                            <div class="case-metric-value">90 000 ₽</div>
+                            <div class="case-metric-label">Было</div>
+                        </div>
+                        <div class="case-metric">
+                            <div class="case-metric-value">160 000 ₽</div>
+                            <div class="case-metric-label">Стало</div>
+                        </div>
+                        <div class="case-metric">
+                            <div class="case-metric-value">3 мес</div>
+                            <div class="case-metric-label">Срок</div>
+                        </div>
+                    </div>
+                    <p class="case-text">"Перестала бояться повышать цены. Клиенты ценят системный подход и возвращаются регулярно. Запись теперь на 3 недели вперед."</p>
+                </div>
+            </div>
+            <div class="case-card">
+                <div class="case-header">
+                    <div class="case-name">Мария, Казань</div>
+                    <div class="case-city">Косметолог, 3 года опыта</div>
+                </div>
+                <div class="case-body">
+                    <div class="case-metrics">
+                        <div class="case-metric">
+                            <div class="case-metric-value">40 000 ₽</div>
+                            <div class="case-metric-label">Было</div>
+                        </div>
+                        <div class="case-metric">
+                            <div class="case-metric-value">220 000 ₽</div>
+                            <div class="case-metric-label">Стало</div>
+                        </div>
+                        <div class="case-metric">
+                            <div class="case-metric-value">3 мес</div>
+                            <div class="case-metric-label">Срок</div>
+                        </div>
+                    </div>
+                    <p class="case-text">"Система напоминаний сократила неявки на 80%. Теперь я точно знаю, сколько заработаю в этом месяце."</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="reviews">
+    <div class="container">
+        <div class="section-label">Отзывы</div>
+        <h2 class="section-title">Что говорят ученицы</h2>
+        <p class="section-subtitle">
+            Реальные истории женщин, которые прошли путь от хаоса к системе.
+        </p>
+        <div class="reviews-grid">
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="review-avatar">А</div>
+                    <div>
+                        <div class="review-name">Анна К.</div>
+                        <div class="review-role">Косметолог, Москва</div>
+                    </div>
+                </div>
+                <p class="review-text">"Валерий не дает пустых мотивационных речей. Он приходит с конкретным планом, показывает цифры, объясняет, где утекает прибыль. За 4 месяца доход вырос в 2.5 раза."</p>
+                <div class="review-result">Результат: 70 000 → 180 000 ₽/мес</div>
+            </div>
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="review-avatar">Е</div>
+                    <div>
+                        <div class="review-name">Екатерина М.</div>
+                        <div class="review-role">Косметолог, Санкт-Петербург</div>
+                    </div>
+                </div>
+                <p class="review-text">"Я боялась называть цену и предлагать курс процедур. Валерий дал скрипты, которые снимают возражение 'дорого'. Теперь клиенты сами просят дополнительные услуги."</p>
+                <div class="review-result">Результат: запись на 3 недели вперед</div>
+            </div>
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="review-avatar">М</div>
+                    <div>
+                        <div class="review-name">Мария С.</div>
+                        <div class="review-role">Косметолог, Казань</div>
+                    </div>
+                </div>
+                <p class="review-text">"После декрета база 'остыла', я не знала, с чего начать. За 2 недели по плану Валерия вернула 60% старых клиентов. Теперь работаю 3 дня в неделю и зарабатываю больше, чем раньше."</p>
+                <div class="review-result">Результат: 80 000 ₽ при графике 3 дня/нед</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="guarantee">
+    <div class="container">
+        <div class="guarantee-box">
+            <div class="guarantee-icon">️</div>
+            <h2>Гарантия результата</h2>
+            <p>
+                Если за 2 месяца вы не выйдете на доход 150 000+ рублей, мы продолжаем работать бесплатно до достижения цели. Я уверен в своей методологии, потому что она проверена на собственном салоне и десятках учениц. Риск беру на себя.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="lead-magnet">
+    <div class="container">
+        <div class="lead-magnet-grid">
+            <div class="lead-magnet-visual">
+                <div class="lead-magnet-icon">📘</div>
+                <div class="lead-magnet-title">Бесплатный гайд</div>
+                <div class="lead-magnet-subtitle">PDF, 24 страницы, чек-листы и скрипты</div>
+                <ul class="lead-magnet-list">
+                    <li>5 шагов к стабильному доходу 100 000+ рублей</li>
+                    <li>Чек-лист "Найдите 3 точки роста за 5 минут"</li>
+                    <li>Скрипт возвращения "спящих" клиентов</li>
+                    <li>Сравнение CRM-систем для косметологов</li>
+                    <li>Кейсы учениц с цифрами "до/после"</li>
+                </ul>
+            </div>
+            <div>
+                <div class="section-label">Подарок</div>
+                <h2 class="section-title">Скачайте гайд и начните действовать сегодня</h2>
+                <p class="section-subtitle" style="margin-bottom: 24px;">
+                    Пошаговый план, который можно применять сразу. Без воды, только конкретные действия.
+                </p>
+                <a href="#cta-form" class="btn btn-large">Получить гайд бесплатно</a>
+                <p style="font-size: 13px; color: var(--gray-500); margin-top: 16px;">
+                    Отправим на email в течение 5 минут. Без спама.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta" id="cta-form">
+    <div class="container">
+        <div class="cta-grid">
+            <div class="cta-content">
+                <div class="section-label" style="background: rgba(232,119,46,0.2);">Бесплатный разбор</div>
+                <h2>20-минутный созвон. Найдем слабое звено в вашем бизнесе.</h2>
+                <p>
+                    Проводится лично Валерием Панковым. Без обязательств и давления. Вы получите конкретные рекомендации, даже если не пойдете в наставничество.
+                </p>
+                <ul class="cta-benefits">
+                    <li>Анализ текущих финансовых показателей</li>
+                    <li>Выявление главной точки роста в вашем кабинете</li>
+                    <li>3 конкретных шага к увеличению дохода</li>
+                    <li>Рекомендации по подходящей CRM-системе</li>
+                    <li>Средняя продолжительность: 20-25 минут</li>
+                </ul>
+                <div class="spots-counter">
+                    <span class="spots-dot"></span>
+                    Осталось 3 места на этой неделе
+                </div>
+            </div>
+            <div class="cta-form">
+                <div id="formContent">
+                    <h3>Записаться на бесплатный разбор</h3>
+                    <p class="cta-form-subtitle">Заполните форму, и я свяжусь с вами в течение 2 часов</p>
+                    <form id="contactForm" onsubmit="handleSubmit(event)">
+                        <div class="form-group">
+                            <label>Ваше имя *</label>
+                            <input type="text" name="name" required placeholder="Как к вам обращаться">
+                        </div>
+                        <div class="form-group">
+                            <label>Telegram или телефон *</label>
+                            <input type="text" name="contact" required placeholder="@username или +7...">
+                        </div>
+                        <div class="form-group">
+                            <label>Ваша ситуация</label>
+                            <select name="segment">
+                                <option value="">Выберите ваш сценарий</option>
+                                <option value="solo">Мастер-ремесленник в малом городе</option>
+                                <option value="burnout">Выгоревший эксперт</option>
+                                <option value="owner">Владелец студии в хаосе</option>
+                                <option value="parttime">Совместитель (найм + косметология)</option>
+                                <option value="newbie">Новичок после курсов</option>
+                                <option value="return">Возвращение из декрета</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Главная проблема сейчас</label>
+                            <textarea name="problem" placeholder="Опишите, что болит больше всего"></textarea>
+                        </div>
+                        <button type="submit" class="btn form-submit">Записаться на бесплатный разбор</button>
+                    </form>
+                    <p class="form-note">Нажимая кнопку, вы соглашаетесь с <a href="privacy.html">политикой обработки данных</a></p>
+                </div>
+                <div class="form-success" id="formSuccess">
+                    <div class="form-success-icon">✅</div>
+                    <h4>Заявка отправлена!</h4>
+                    <p>Я свяжусь с вами в течение 2 часов в рабочее время. Если срочно, напишите в Telegram: <a href="https://t.me/Valeriy_Pankov" style="color: var(--primary);">@Valeriy_Pankov</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="articles" id="articles">
+    <div class="container">
+        <div class="section-label">Материалы</div>
+        <h2 class="section-title">Бесплатные статьи для роста</h2>
+        <p class="section-subtitle">
+            Практические инструкции, которые можно применять сразу.
+        </p>
+        <div class="articles-grid">
+            <div class="article-card">
+                <div class="article-tag">Продажи</div>
+                <h3>Как продавать в косметологии без давления?</h3>
+                <p>Скрипт консультации, который закрывает 8 из 10 клиентов на курс процедур. Узнайте, как перестать бояться озвучивать цену и продавать как инженер, а не как продавец.</p>
+                <a href="#" class="article-link">Читать статью →</a>
+            </div>
+            <div class="article-card">
+                <div class="article-tag">Автоматизация</div>
+                <h3>CRM — ваш второй мозг в косметологии</h3>
+                <p>Почему бумажные блокноты убивают вашу прибыль и как за 1 день перевести клиентскую базу в цифру. Пошаговая инструкция с сравнением систем.</p>
+                <a href="#" class="article-link">Читать статью →</a>
+            </div>
+            <div class="article-card">
+                <div class="article-tag">Стратегия</div>
+                <h3>Почему в маленьком городе клиенты уходят к конкурентам, даже если у вас дешевле?</h3>
+                <p>Разбор мифа "у людей нет денег" и инженерный подход к обоснованию ценности процедуры без оправданий.</p>
+                <a href="#" class="article-link">Читать статью →</a>
+            </div>
+            <div class="article-card">
+                <div class="article-tag">Система</div>
+                <h3>Бизнес без CRM как решето: куда утекают до 40% ваших повторных клиентов</h3>
+                <p>Как остановить утечку и построить механизм удержания, который работает без вашего постоянного контроля.</p>
+                <a href="#" class="article-link">Читать статью →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <div class="footer-brand">ПАНКОВ <span>SYSTEM</span></div>
+                <p class="footer-desc">
+                    Система роста для косметологов. Переводим кабинет из хаоса в автоматизированный бизнес с доходом 150 000+ рублей.
+                </p>
+            </div>
+            <div>
+                <div class="footer-title">Навигация</div>
+                <ul class="footer-links">
+                    <li><a href="#segments">Для кого</a></li>
+                    <li><a href="#about">Кто я</a></li>
+                    <li><a href="#method">Метод</a></li>
+                    <li><a href="#cases">Кейсы</a></li>
+                    <li><a href="#articles">Материалы</a></li>
+                </ul>
+            </div>
+            <div>
+                <div class="footer-title">Контакты</div>
+                <ul class="footer-links">
+                    <li><a href="tel:+79174178388">+7 917 417-83-88</a></li>
+                    <li><a href="https://t.me/Valeriy_Pankov">@Valeriy_Pankov</a></li>
+                    <li><a href="https://vk.com/valeriy_pankov">valeriy_pankov</a></li>
+                    <li><a href="mailto:info@pankov-system.ru">info@pankov-system.ru</a></li>
+                </ul>
+            </div>
+            <div>
+                <div class="footer-title">Юридическая информация</div>
+                <ul class="footer-links">
+                    <li>ИП Панков Валерий Александрович</li>
+                    <li>ИНН: 021602349241</li>
+                    <li>ОГРНИП: 320028000025284</li>
+                    <li><a href="privacy.html">Политика конфиденциальности</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>© 2025 ПАНКОВ SYSTEM. Все права защищены.</div>
+            <div class="footer-legal">Предложение не является публичной офертой.</div>
+        </div>
+    </div>
+</footer>
+
+<!-- Popup -->
+<div class="popup-overlay" id="popupOverlay">
+    <div class="popup">
+        <button class="popup-close" onclick="closePopup()">×</button>
+        <div class="popup-icon">📘</div>
+        <h3>Заберите бесплатный гайд</h3>
+        <p>5 шагов к стабильному доходу 100 000+ рублей для косметолога. Чек-листы, скрипты и кейсы учениц.</p>
+        <a href="#cta-form" class="btn" style="width: 100%;" onclick="closePopup()">Получить гайд</a>
+    </div>
+</div>
+
+<!-- Telegram Bot -->
+<div class="telegram-bot">
+    <div class="telegram-tooltip">
+        Напишите в Telegram, если хотите быстрый ответ на ваш вопрос. Отвечаю в течение часа.
+    </div>
+    <a href="https://t.me/Valeriy_Pankov" class="telegram-btn" target="_blank" aria-label="Написать в Telegram">
+        ✈
+    </a>
+</div>
+
+<script>
+    // Form handling
+    function handleSubmit(e) {
+        e.preventDefault();
+        const form = document.getElementById('contactForm');
+        const formData = new FormData(form);
+        
+        // Simulate form submission
+        setTimeout(() => {
+            document.getElementById('formContent').style.display = 'none';
+            document.getElementById('formSuccess').classList.add('active');
+            
+            // Yandex Metrika goal
+            if (typeof ym !== 'undefined') {
+                ym(106064210, 'reachGoal', 'form_submit');
+            }
+        }, 500);
+    }
+    
+    // Popup after 30 seconds
+    let popupShown = false;
+    setTimeout(() => {
+        if (!popupShown && !localStorage.getItem('popupShown')) {
+            document.getElementById('popupOverlay').classList.add('active');
+            popupShown = true;
+            localStorage.setItem('popupShown', 'true');
+        }
+    }, 30000);
+    
+    function closePopup() {
+        document.getElementById('popupOverlay').classList.remove('active');
+    }
+    
+    document.getElementById('popupOverlay').addEventListener('click', function(e) {
+        if (e.target === this) {
+            closePopup();
+        }
+    });
+    
+    // Mobile menu
+    function toggleMobileMenu() {
+        const nav = document.querySelector('nav');
+        if (nav.style.display === 'flex') {
+            nav.style.display = 'none';
+        } else {
+            nav.style.display = 'flex';
+            nav.style.flexDirection = 'column';
+            nav.style.position = 'absolute';
+            nav.style.top = '70px';
+            nav.style.left = '0';
+            nav.style.right = '0';
+            nav.style.background = 'white';
+            nav.style.padding = '20px';
+            nav.style.boxShadow = '0 4px 20px rgba(0,0,0,0.1)';
+        }
+    }
+    
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                e.preventDefault();
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        });
+    });
+    
+    // Intersection Observer for animations
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+    
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'translateY(0)';
+            }
+        });
+    }, observerOptions);
+    
+    document.querySelectorAll('.segment-card, .method-card, .case-card, .review-card, .article-card').forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        observer.observe(el);
+    });
+</script>
+
+</body>
+</html>
